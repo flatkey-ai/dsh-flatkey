@@ -6,7 +6,7 @@ Flatkey makes this plugin and sells the API it connects to. DeepSeek Harness is 
 
 ## Install
 
-You need DeepSeek Harness 0.3 and [pnpm](https://pnpm.io/installation), the tool `dsh` installs plugins with.
+You need DeepSeek Harness 0.3, [pnpm](https://pnpm.io/installation), the tool `dsh` installs plugins with, and [Git](https://git-scm.com/downloads), which pnpm calls to find the plugin on GitHub.
 
 ```sh
 npx @deepseek-ai/dsh plugin --profile web add github:flatkey-ai/dsh-flatkey
