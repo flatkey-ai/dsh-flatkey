@@ -6,14 +6,20 @@ Flatkey makes this plugin and sells the API it connects to. DeepSeek Harness is 
 
 ## Install
 
-You need DeepSeek Harness 0.3, [pnpm](https://pnpm.io/installation), the tool `dsh` installs plugins with, and [Git](https://git-scm.com/downloads), which pnpm calls to find the plugin on GitHub.
+You need DeepSeek Harness 0.3 and [pnpm](https://pnpm.io/installation), the tool `dsh` installs plugins with.
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile web add github:flatkey-ai/dsh-flatkey
+npx @deepseek-ai/dsh plugin --profile web add @flatkey-ai/dsh-flatkey
 npx @deepseek-ai/dsh web
 ```
 
-You can also do it in the window: open **Plugins**, click **Add plugin**, enter `https://github.com/flatkey-ai/dsh-flatkey` and restart `dsh` if it asks you to.
+You can also do it in the window: open **Plugins**, click **Add plugin**, enter `@flatkey-ai/dsh-flatkey` and restart `dsh` if it asks you to.
+
+pnpm takes a version from npm only once it is 24 hours old. If you want a newer one right away, add the plugin from GitHub. For that you also need [Git](https://git-scm.com/downloads):
+
+```sh
+npx @deepseek-ai/dsh plugin --profile web add github:flatkey-ai/dsh-flatkey
+```
 
 Then add your key:
 
@@ -55,7 +61,7 @@ To use another model of your Flatkey account, add it on the same **Models** page
 Install the plugin in the `headless` profile too:
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile headless add github:flatkey-ai/dsh-flatkey
+npx @deepseek-ai/dsh plugin --profile headless add @flatkey-ai/dsh-flatkey
 ```
 
 Save the model you want as `flatkey.yml`:
@@ -88,7 +94,7 @@ DeepSeek Harness is still a preview and changes quickly. If it says that this pl
 ## Update or remove
 
 ```sh
-npx @deepseek-ai/dsh plugin --profile web remove dsh-flatkey
+npx @deepseek-ai/dsh plugin --profile web remove @flatkey-ai/dsh-flatkey
 ```
 
 Restart `dsh` afterwards. To get a newer version, remove the plugin and add it again. Your saved key stays.
