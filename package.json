@@ -1,7 +1,7 @@
 {
   "name": "@flatkey-ai/dsh-flatkey",
   "version": "0.1.0",
-  "description": "Flatkey model provider for DeepSeek Harness (dsh): DeepSeek, GLM, Kimi, Qwen, MiniMax and Gemini models with one API key",
+  "description": "Flatkey model provider for DeepSeek Harness (dsh): chat models from Flatkey, the AI infrastructure platform with one API key for image, video and text models",
   "type": "module",
   "license": "MIT",
   "author": "Flatkey <support@flatkey.ai>",

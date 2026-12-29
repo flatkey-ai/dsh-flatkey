@@ -1,6 +1,8 @@
 # Flatkey for DeepSeek Harness
 
-[Flatkey](https://flatkey.ai) as a model provider in [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`). One API key for DeepSeek, GLM, Kimi, Qwen, MiniMax and Gemini models.
+[Flatkey](https://flatkey.ai) is an AI infrastructure platform with one API key for AI models and tools: images (Nano Banana 3, GPT Image 2.6), video (Seedance 2.5, Kling 4.0, Wan 3.0) and text (Gemini, DeepSeek, Qwen, Kimi, GLM).
+
+This plugin adds its chat models to [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) (`dsh`). For images and videos, add [dsh-flatkey-media](https://github.com/flatkey-ai/dsh-flatkey-media).
 
 Flatkey makes this plugin and sells the API it connects to. DeepSeek Harness is a product of DeepSeek, and DeepSeek has nothing to do with this plugin.
 
